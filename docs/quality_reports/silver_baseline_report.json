@@ -1,0 +1,14 @@
+{
+    "dataset": "orders",
+    "batch": "INITIAL_BASELINE",
+    "baseline_watermark": 8,
+    "input_records": 99446,
+    "valid_records": 99446,
+    "rejected_records": 0,
+    "silver_records_verified": 99446,
+    "quarantine_records_verified": 0,
+    "silver_path": "data\\silver\\orders\\current",
+    "quarantine_path": "data\\quarantine\\orders\\baseline",
+    "processed_at_utc": "2026-12-15T15:42:19.754580+00:00",
+    "status": "SUCCESS"
+}

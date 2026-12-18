@@ -1,0 +1,27 @@
+{
+    "benchmark": "Full vs Incremental Extraction",
+    "source_database": "olist_source",
+    "source_table": "orders",
+    "repeats": 3,
+    "incremental_change_id_range": {
+        "start_exclusive": 16,
+        "end_inclusive": 24
+    },
+    "full_extraction": {
+        "median_seconds": 2.745835,
+        "median_rows_read": 99456
+    },
+    "incremental_extraction": {
+        "median_seconds": 0.940861,
+        "median_snapshots_read": 8,
+        "events_read": 8
+    },
+    "comparison": {
+        "row_reduction_percent": 99.992,
+        "full_to_incremental_time_ratio": 2.9184,
+        "faster_method": "Incremental"
+    },
+    "correctness_check": "PASS",
+    "watermark_modified": false,
+    "executed_at_utc": "2026-12-17T06:30:33.220657+00:00"
+}

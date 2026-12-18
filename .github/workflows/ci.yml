@@ -1,0 +1,55 @@
+
+name: Data Platform CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    name: Python Compilation and Unit Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Install CI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+
+      - name: Check patch formatting
+        run: git diff --check
+
+      - name: Compile Python source
+        run: python -m compileall -q src tests
+
+      - name: Run unit tests
+        run: python -m pytest -m "not integration" -q
+
+  docker-tests:
+    name: Docker Build and Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build CI Docker image
+        run: docker build -t olist-data-platform-ci .
+
+      - name: Run tests inside Docker
+        run: docker run --rm olist-data-platform-ci

@@ -1,0 +1,10 @@
+file_name,table_name,expected_rows,loaded_rows,status
+olist_orders_dataset.csv,orders,99441,99441,PASS
+olist_customers_dataset.csv,customers,99441,99441,PASS
+olist_order_items_dataset.csv,order_items,112650,112650,PASS
+olist_order_payments_dataset.csv,order_payments,103886,103886,PASS
+olist_order_reviews_dataset.csv,order_reviews,99224,99224,PASS
+olist_products_dataset.csv,products,32951,32951,PASS
+olist_sellers_dataset.csv,sellers,3095,3095,PASS
+olist_geolocation_dataset.csv,geolocation,1000163,1000163,PASS
+product_category_name_translation.csv,product_category_translation,71,71,PASS

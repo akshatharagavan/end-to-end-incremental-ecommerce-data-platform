@@ -1,0 +1,141 @@
+{
+    "report": "Phase 13 - Consolidated Performance Benchmark",
+    "generated_at_utc": "2026-12-17T07:18:12.089616+00:00",
+    "project": "Olist End-to-End Incremental Data Platform",
+    "benchmark_sections": {
+        "pandas_vs_pyspark": {
+            "median_seconds": {
+                "Pandas": 0.378,
+                "PySpark": 1.5
+            },
+            "correctness": "PASS",
+            "runs": 6
+        },
+        "full_vs_incremental_extraction": {
+            "median_seconds": {
+                "Full": 2.746,
+                "Incremental": 0.941
+            },
+            "runs": 6,
+            "correctness": "PASS",
+            "watermark_modified": false,
+            "row_reduction_percent": 99.992,
+            "full_to_incremental_time_ratio": 2.9184,
+            "faster_method": "Incremental",
+            "full_median_seconds": 2.745835,
+            "incremental_median_seconds": 0.940861
+        },
+        "baseline_vs_incremental_transformation": {
+            "median_seconds": {
+                "Baseline transformation": 5.613,
+                "Incremental transformation": 1.554,
+                "Incremental merge replay": 8.245
+            },
+            "runs": 9,
+            "correctness": "PASS",
+            "merge_writes_performed": false,
+            "watermark_modified": false,
+            "production_silver_modified": false
+        },
+        "warehouse_loading": {
+            "stage_median_seconds": {
+                "Source extraction": 6.668,
+                "Initial fact table preparation": 0.214,
+                "Customer dimension SCD Type 2": 118.444,
+                "Product dimension SCD Type 1": 14.565,
+                "Seller dimension SCD Type 1": 0.773,
+                "Date dimension": 1.612,
+                "Orders fact": 74.314,
+                "Order items fact": 47.297,
+                "Warehouse verification": 1.678
+            },
+            "total_measured_seconds": 265.564892,
+            "repetitions": 1,
+            "correctness": "PASS",
+            "production_unchanged": true,
+            "foreign_key_constraints_copied": false,
+            "row_counts": {
+                "dim_customer": 99441,
+                "dim_product": 32951,
+                "dim_seller": 3095,
+                "dim_date": 3757,
+                "fact_orders": 99456,
+                "fact_order_items": 112650
+            },
+            "integrity_checks": {
+                "customers": 99441,
+                "products": 32951,
+                "sellers": 3095,
+                "dates": 3757,
+                "orders": 99456,
+                "order_items": 112650,
+                "duplicate_orders": 0,
+                "duplicate_order_items": 0,
+                "unmatched_customers": 0,
+                "unmatched_products": 0,
+                "unmatched_sellers": 0
+            }
+        },
+        "airflow_execution": {
+            "task_durations_seconds": {
+                "extract_orders": 12.01,
+                "check_extraction": 0.612,
+                "skip_no_changes": 0.0,
+                "merge_silver": 91.467,
+                "run_quality_checks": 24.126,
+                "rebuild_warehouse": 334.343,
+                "run_dbt_build": 41.381,
+                "pipeline_complete": 0.362
+            },
+            "task_execution_total_seconds": 504.301,
+            "dag_wall_clock_seconds": 512.909,
+            "successful_tasks": 7,
+            "skipped_tasks": 1,
+            "failed_or_other_tasks": [],
+            "warehouse_task_share_percent": 66.3,
+            "correctness": "PASS"
+        },
+        "sql_optimization": {
+            "source_file": "benchmarks/sql/performance_results.csv",
+            "row_count": 3,
+            "results": [
+                {
+                    "query": "Q1",
+                    "baseline_avg_ms": "203.20",
+                    "optimised_avg_ms": "63.06",
+                    "improvement_percent": "68.97",
+                    "optimisation": "FORCE INDEX idx_fact_orders_status_date"
+                },
+                {
+                    "query": "Q2",
+                    "baseline_avg_ms": "463.40",
+                    "optimised_avg_ms": "308.60",
+                    "improvement_percent": "33.42",
+                    "optimisation": "Covering index on product_sk price freight_value"
+                },
+                {
+                    "query": "Q3",
+                    "baseline_avg_ms": "549.00",
+                    "optimised_avg_ms": "473.40",
+                    "improvement_percent": "13.77",
+                    "optimisation": "FORCE INDEX idx_fact_orders_status_date"
+                }
+            ]
+        }
+    },
+    "charts": {
+        "pandas_vs_spark": "charts\\01_pandas_vs_spark.png",
+        "full_vs_incremental": "charts\\02_full_vs_incremental_extraction.png",
+        "transformation": "charts\\03_transformation_comparison.png",
+        "warehouse": "charts\\04_warehouse_stage_timings.png",
+        "airflow": "charts\\05_airflow_task_timings.png"
+    },
+    "overall_validation": {
+        "pandas_vs_pyspark": "PASS",
+        "full_vs_incremental_extraction": "PASS",
+        "baseline_vs_incremental_transformation": "PASS",
+        "warehouse_loading": "PASS",
+        "airflow_execution": "PASS",
+        "production_warehouse_unchanged": true
+    }
+}

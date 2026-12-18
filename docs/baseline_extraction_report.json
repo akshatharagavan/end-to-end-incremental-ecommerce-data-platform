@@ -1,0 +1,11 @@
+{
+    "dataset": "orders",
+    "source_database": "olist_source",
+    "source_table": "orders",
+    "records_extracted": 99446,
+    "records_verified": 99446,
+    "chunk_size": 10000,
+    "output_file": "data\\bronze\\orders\\baseline\\orders_baseline.parquet",
+    "processed_at_utc": "2026-12-15T15:39:35.714698+00:00",
+    "status": "SUCCESS"
+}

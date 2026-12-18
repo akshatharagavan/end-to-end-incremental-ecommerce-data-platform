@@ -1,0 +1,28 @@
+{
+    "status": "SUCCESS",
+    "executed_at": "2026-12-16T14:36:28.464476",
+    "warehouse": "olist_warehouse",
+    "source": "olist_source",
+    "counts": {
+        "customers": 99441,
+        "products": 32951,
+        "sellers": 3095,
+        "dates": 3757,
+        "orders": 99456,
+        "order_items": 112650,
+        "duplicate_orders": 0,
+        "duplicate_order_items": 0,
+        "unmatched_customers": 0,
+        "unmatched_products": 0,
+        "unmatched_sellers": 0
+    },
+    "customer_dimension_strategy": "SCD Type 2",
+    "product_dimension_strategy": "SCD Type 1",
+    "seller_dimension_strategy": "SCD Type 1",
+    "fact_orders_grain": "One row per order",
+    "fact_order_items_grain": "One row per order_id and order_item_id",
+    "fact_deletion_order": [
+        "fact_order_items",
+        "fact_orders"
+    ]
+}

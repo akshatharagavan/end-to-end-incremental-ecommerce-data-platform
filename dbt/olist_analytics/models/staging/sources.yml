@@ -1,0 +1,27 @@
+
+version: 2
+
+sources:
+  - name: warehouse
+    description: Phase 8 MySQL dimensional warehouse.
+    database: olist_warehouse
+    schema: olist_warehouse
+
+    tables:
+      - name: dim_customer
+        description: Customer dimension with SCD Type 2 history.
+
+      - name: dim_product
+        description: Product dimension with SCD Type 1 attributes.
+
+      - name: dim_seller
+        description: Seller dimension with SCD Type 1 attributes.
+
+      - name: dim_date
+        description: Calendar date dimension.
+
+      - name: fact_orders
+        description: One record per order.
+
+      - name: fact_order_items
+        description: One record per order item.

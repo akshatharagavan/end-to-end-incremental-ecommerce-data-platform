@@ -1,0 +1,20 @@
+{
+    "dataset": "orders",
+    "batch": "batch_000000000017_000000000024",
+    "input_records": 8,
+    "valid_records": 8,
+    "rejected_records": 0,
+    "quarantine_records_verified": 0,
+    "previous_silver_records": 99451,
+    "incoming_valid_records": 8,
+    "new_orders_inserted": 5,
+    "existing_orders_updated_or_replayed": 3,
+    "final_silver_records": 99456,
+    "published_silver_records_verified": 99456,
+    "duplicate_order_ids": 0,
+    "null_order_ids": 0,
+    "silver_path": "data\\silver\\orders\\current",
+    "quarantine_path": "data\\quarantine\\orders\\incremental\\batch_000000000017_000000000024",
+    "processed_at_utc": "2026-12-16T09:00:26.257856+00:00",
+    "status": "SUCCESS"
+}

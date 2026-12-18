@@ -1,0 +1,4 @@
+query,baseline_avg_ms,optimised_avg_ms,improvement_percent,optimisation
+Q1,203.20,63.06,68.97,FORCE INDEX idx_fact_orders_status_date
+Q2,463.40,308.60,33.42,Covering index on product_sk price freight_value
+Q3,549.00,473.40,13.77,FORCE INDEX idx_fact_orders_status_date

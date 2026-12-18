@@ -1,0 +1,10 @@
+run,stage,input_rows,valid_rows,rejected_rows,elapsed_seconds,correctness
+1,Baseline transformation,99446,99446,0,21.807199,PASS
+1,Incremental transformation,8,8,0,2.820807,PASS
+1,Incremental merge replay,8,99456,0,9.976376,PASS
+2,Baseline transformation,99446,99446,0,4.834986,PASS
+2,Incremental transformation,8,8,0,1.553794,PASS
+2,Incremental merge replay,8,99456,0,8.245023,PASS
+3,Baseline transformation,99446,99446,0,5.613268,PASS
+3,Incremental transformation,8,8,0,1.172061,PASS
+3,Incremental merge replay,8,99456,0,5.444337,PASS

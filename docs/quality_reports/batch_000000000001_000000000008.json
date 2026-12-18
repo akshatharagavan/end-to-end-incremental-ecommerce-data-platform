@@ -1,0 +1,12 @@
+{
+    "batch_name": "batch_000000000001_000000000008",
+    "processed_at_utc": "2026-12-15T15:28:00.324153+00:00",
+    "input_records": 8,
+    "valid_records": 8,
+    "rejected_records": 0,
+    "silver_records_verified": 8,
+    "quarantine_records_verified": 0,
+    "silver_path": "data\\silver\\orders\\batch_000000000001_000000000008",
+    "quarantine_path": "data\\quarantine\\orders\\batch_000000000001_000000000008",
+    "status": "SUCCESS"
+}

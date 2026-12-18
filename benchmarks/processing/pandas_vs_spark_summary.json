@@ -1,0 +1,27 @@
+{
+    "Pandas": {
+        "median_seconds": 0.378042,
+        "minimum_seconds": 0.186627,
+        "maximum_seconds": 4.088543
+    },
+    "PySpark": {
+        "median_seconds": 1.500454,
+        "minimum_seconds": 1.185538,
+        "maximum_seconds": 13.187595
+    },
+    "benchmark_metadata": {
+        "input_path": "D:\\DataEngineering\\Project1_Batch_ELT\\data\\silver\\orders\\current",
+        "repeats": 3,
+        "input_rows": 99456,
+        "output_groups": 8,
+        "spark_startup_seconds": 57.997544,
+        "correctness_check": "PASS",
+        "python_version": "3.11.1",
+        "pandas_version": "2.3.3",
+        "spark_version": "4.3.0"
+    },
+    "comparison": {
+        "faster_engine": "Pandas",
+        "pandas_to_spark_time_ratio": 3.969
+    }
+}

@@ -1,0 +1,88 @@
+
+version: 2
+
+models:
+  - name: stg_orders
+    description: Standardized order-level records.
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_sk
+
+      - name: order_status
+        tests:
+          - not_null
+
+  - name: stg_order_items
+    description: Standardized order-item records.
+    columns:
+      - name: order_item_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: order_id
+        tests:
+          - not_null
+
+      - name: product_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_sk
+
+      - name: seller_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_sellers')
+              field: seller_sk
+
+  - name: stg_customers
+    columns:
+      - name: customer_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_id
+        tests:
+          - not_null
+
+  - name: stg_products
+    columns:
+      - name: product_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: product_id
+        tests:
+          - not_null
+
+  - name: stg_sellers
+    columns:
+      - name: seller_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: seller_id
+        tests:
+          - not_null
+
+  - name: stg_dates
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+          - unique

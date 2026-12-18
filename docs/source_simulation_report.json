@@ -1,0 +1,29 @@
+{
+    "batch_id": "PHASE11_POSITIVE_001",
+    "created_at_utc": "2026-12-16T08:55:58.061519",
+    "new_orders": [
+        "SIMPHASE11POS001ORDER001",
+        "SIMPHASE11POS001ORDER002",
+        "SIMPHASE11POS001ORDER003",
+        "SIMPHASE11POS001ORDER004",
+        "SIMPHASE11POS001ORDER005"
+    ],
+    "updated_orders": [
+        {
+            "order_id": "027b013d2186e25c2b82beb3679d0833",
+            "previous_status": "shipped",
+            "new_status": "delivered"
+        },
+        {
+            "order_id": "02a0eb7c22b0616c767a45954a2a28f6",
+            "previous_status": "invoiced",
+            "new_status": "delivered"
+        },
+        {
+            "order_id": "02b9fd867657f257dc634a2e7e0f73c5",
+            "previous_status": "shipped",
+            "new_status": "delivered"
+        }
+    ],
+    "status": "SUCCESS"
+}

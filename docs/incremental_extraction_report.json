@@ -1,0 +1,11 @@
+{
+    "pipeline": "orders_incremental",
+    "status": "SUCCESS",
+    "previous_watermark": 16,
+    "new_watermark": 24,
+    "events_extracted": 8,
+    "snapshots_extracted": 8,
+    "events_file": "data\\bronze\\orders\\events\\batch_000000000017_000000000024.parquet",
+    "snapshots_file": "data\\bronze\\orders\\snapshots\\batch_000000000017_000000000024.parquet",
+    "executed_at_utc": "2026-12-16T08:58:52.560487+00:00"
+}

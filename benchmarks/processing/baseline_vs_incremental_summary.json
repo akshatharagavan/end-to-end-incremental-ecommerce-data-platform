@@ -1,0 +1,33 @@
+{
+    "benchmark": "Baseline vs Incremental Transformation",
+    "spark_startup_seconds": 25.609859,
+    "baseline_input_rows": 99446,
+    "incremental_input_rows": 8,
+    "current_silver_rows": 99456,
+    "incremental_batch": "17-24",
+    "merge_mode": "idempotent replay",
+    "merge_writes_performed": false,
+    "watermark_modified": false,
+    "production_silver_modified": false,
+    "correctness": "PASS",
+    "results": {
+        "Baseline transformation": {
+            "median_seconds": 5.613268,
+            "min_seconds": 4.834986,
+            "max_seconds": 21.807199,
+            "runs": 3
+        },
+        "Incremental transformation": {
+            "median_seconds": 1.553794,
+            "min_seconds": 1.172061,
+            "max_seconds": 2.820807,
+            "runs": 3
+        },
+        "Incremental merge replay": {
+            "median_seconds": 8.245023,
+            "min_seconds": 5.444337,
+            "max_seconds": 9.976376,
+            "runs": 3
+        }
+    }
+}

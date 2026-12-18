@@ -1,0 +1,97 @@
+{
+    "benchmark": "Warehouse Loading Performance",
+    "executed_at_utc": "2026-12-17T06:54:17.374466+00:00",
+    "status": "SUCCESS",
+    "source_database": "olist_source",
+    "production_database": "olist_warehouse",
+    "benchmark_database": "olist_warehouse_benchmark",
+    "benchmark_method": "One full isolated warehouse load using actual project loading functions.",
+    "repetitions": 1,
+    "foreign_key_constraints_copied": false,
+    "source_row_counts": {
+        "orders": 99456,
+        "customers": 99441,
+        "order_items": 112650,
+        "products": 32951,
+        "sellers": 3095,
+        "product_category_translation": 71
+    },
+    "production_counts_before": {
+        "dim_customer": 99441,
+        "dim_product": 32951,
+        "dim_seller": 3095,
+        "dim_date": 3757,
+        "fact_orders": 99456,
+        "fact_order_items": 112650
+    },
+    "production_counts_after": {
+        "dim_customer": 99441,
+        "dim_product": 32951,
+        "dim_seller": 3095,
+        "dim_date": 3757,
+        "fact_orders": 99456,
+        "fact_order_items": 112650
+    },
+    "production_unchanged": true,
+    "benchmark_warehouse_counts": {
+        "dim_customer": 99441,
+        "dim_product": 32951,
+        "dim_seller": 3095,
+        "dim_date": 3757,
+        "fact_orders": 99456,
+        "fact_order_items": 112650
+    },
+    "integrity_checks": {
+        "customers": 99441,
+        "products": 32951,
+        "sellers": 3095,
+        "dates": 3757,
+        "orders": 99456,
+        "order_items": 112650,
+        "duplicate_orders": 0,
+        "duplicate_order_items": 0,
+        "unmatched_customers": 0,
+        "unmatched_products": 0,
+        "unmatched_sellers": 0
+    },
+    "stage_timings": [
+        {
+            "stage": "Source extraction",
+            "elapsed_seconds": 6.668233
+        },
+        {
+            "stage": "Initial fact table preparation",
+            "elapsed_seconds": 0.214083
+        },
+        {
+            "stage": "Customer dimension SCD Type 2",
+            "elapsed_seconds": 118.444367
+        },
+        {
+            "stage": "Product dimension SCD Type 1",
+            "elapsed_seconds": 14.564903
+        },
+        {
+            "stage": "Seller dimension SCD Type 1",
+            "elapsed_seconds": 0.772788
+        },
+        {
+            "stage": "Date dimension",
+            "elapsed_seconds": 1.611931
+        },
+        {
+            "stage": "Orders fact",
+            "elapsed_seconds": 74.31415
+        },
+        {
+            "stage": "Order items fact",
+            "elapsed_seconds": 47.296542
+        },
+        {
+            "stage": "Warehouse verification",
+            "elapsed_seconds": 1.677895
+        }
+    ],
+    "total_measured_stage_seconds": 265.564892,
+    "correctness": "PASS"
+}

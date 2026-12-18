@@ -1,0 +1,72 @@
+{
+    "benchmark": "Airflow Task Execution Timing",
+    "executed_at_utc": "2026-12-17T07:06:44.686808+00:00",
+    "dag_id": "olist_incremental_data_pipeline",
+    "run_id": "manual__2026-12-16T08:58:37.169423+00:00",
+    "task_count": 8,
+    "completed_tasks_with_timings": 8,
+    "successful_tasks": 7,
+    "skipped_tasks": 1,
+    "failed_or_other_tasks": [],
+    "tasks": [
+        {
+            "task_id": "extract_orders",
+            "state": "success",
+            "start_date": "2026-12-16T14:28:40.943085",
+            "end_date": "2026-12-16T14:28:52.952799",
+            "duration_seconds": 12.01
+        },
+        {
+            "task_id": "check_extraction",
+            "state": "success",
+            "start_date": "2026-12-16T14:28:54.652189",
+            "end_date": "2026-12-16T14:28:55.264194",
+            "duration_seconds": 0.612
+        },
+        {
+            "task_id": "skip_no_changes",
+            "state": "skipped",
+            "start_date": "2026-12-16T14:28:55.220244",
+            "end_date": "2026-12-16T14:28:55.220244",
+            "duration_seconds": 0.0
+        },
+        {
+            "task_id": "merge_silver",
+            "state": "success",
+            "start_date": "2026-12-16T14:28:56.973461",
+            "end_date": "2026-12-16T14:30:28.440831",
+            "duration_seconds": 91.467
+        },
+        {
+            "task_id": "run_quality_checks",
+            "state": "success",
+            "start_date": "2026-12-16T14:30:31.042128",
+            "end_date": "2026-12-16T14:30:55.167697",
+            "duration_seconds": 24.126
+        },
+        {
+            "task_id": "rebuild_warehouse",
+            "state": "success",
+            "start_date": "2026-12-16T14:30:55.752055",
+            "end_date": "2026-12-16T14:36:30.095118",
+            "duration_seconds": 334.343
+        },
+        {
+            "task_id": "run_dbt_build",
+            "state": "success",
+            "start_date": "2026-12-16T14:36:30.551270",
+            "end_date": "2026-12-16T14:37:11.932593",
+            "duration_seconds": 41.381
+        },
+        {
+            "task_id": "pipeline_complete",
+            "state": "success",
+            "start_date": "2026-12-16T14:37:13.490531",
+            "end_date": "2026-12-16T14:37:13.852321",
+            "duration_seconds": 0.362
+        }
+    ],
+    "total_task_execution_seconds": 504.301,
+    "dag_wall_clock_seconds": 512.909,
+    "correctness": "PASS"
+}

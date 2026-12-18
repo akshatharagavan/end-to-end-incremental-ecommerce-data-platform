@@ -1,0 +1,7 @@
+run,engine,input_rows,output_groups,execution_seconds
+1,Pandas,99456,8,4.088543
+1,PySpark,99456,8,13.187595
+2,PySpark,99456,8,1.185538
+2,Pandas,99456,8,0.186627
+3,Pandas,99456,8,0.378042
+3,PySpark,99456,8,1.500454

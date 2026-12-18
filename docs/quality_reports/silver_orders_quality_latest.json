@@ -1,0 +1,195 @@
+{
+  "dataset": "silver_orders",
+  "total_records": 99456,
+  "total_checks": 26,
+  "passed_checks": 26,
+  "failed_checks": 0,
+  "success": true,
+  "checks": [
+    {
+      "check": "Required Silver columns exist",
+      "passed": true,
+      "actual": [],
+      "expected": [],
+      "details": ""
+    },
+    {
+      "check": "order_id has no null values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "customer_id has no null values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_status has no null values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_purchase_timestamp has no null values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "_last_change_id has no null values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_id is unique",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "All order statuses belong to the approved list",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_purchase_timestamp contains no malformed supplied timestamps",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_approved_at contains no malformed supplied timestamps",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_delivered_carrier_date contains no malformed supplied timestamps",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_delivered_customer_date contains no malformed supplied timestamps",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "order_estimated_delivery_date contains no malformed supplied timestamps",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "Purchase timestamp is valid and present",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "Delivery timestamp is not earlier than purchase timestamp",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "_last_change_id contains positive numeric values",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": ""
+    },
+    {
+      "check": "Every Silver customer_id exists in MySQL customers",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "details": "All customer references exist."
+    },
+    {
+      "check": "Silver row count matches MySQL source",
+      "passed": true,
+      "actual": 99456,
+      "expected": 99456,
+      "details": ""
+    },
+    {
+      "check": "GX: order_id is not null",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: order_id is unique",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: customer_id is not null",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: order_status is not null",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: order_status is valid",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: purchase timestamp is not null",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: change ID is not null",
+      "passed": true,
+      "actual": 0,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    },
+    {
+      "check": "GX: row count is within expected bounds",
+      "passed": true,
+      "actual": null,
+      "expected": "0 unexpected values",
+      "details": "Great Expectations validation passed."
+    }
+  ],
+  "validated_at_utc": "2026-12-16T09:00:53.740865+00:00",
+  "source_order_count": 99456,
+  "source_customer_count": 99441
+}

@@ -1,0 +1,61 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated data
+data/bronze/
+data/silver/
+data/gold/
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Test and coverage outputs
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Original source datasets
+data/source/
+
+# Generated data layers
+data/bronze/
+data/silver/
+data/gold/
+
+# Separate dbt environment
+.venv_dbt/
+
+# dbt generated files
+dbt/olist_analytics/target/
+dbt/olist_analytics/logs/
+dbt/olist_analytics/dbt_packages/
+# Generated local pipeline data
+data/
+
+# Generated benchmark Parquet files
+benchmarks/processing/phase13_2_runs/

@@ -1,0 +1,7 @@
+method,run,rows_read,events_read,output_files,output_bytes,elapsed_seconds,correctness
+Full,1,99456,0,1,11245593,6.090472,PASS
+Incremental,1,8,8,2,11429,1.616261,PASS
+Full,2,99456,0,1,11245593,2.672889,PASS
+Incremental,2,8,8,2,11429,0.925214,PASS
+Full,3,99456,0,1,11245593,2.745835,PASS
+Incremental,3,8,8,2,11429,0.940861,PASS

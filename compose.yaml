@@ -1,0 +1,10 @@
+
+services:
+  ci-tests:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: olist-ci-tests
+    mem_limit: 1g
+    cpus: 1.0
+    command: python -m pytest -m "not integration" -q

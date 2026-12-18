@@ -1,0 +1,10 @@
+pandas>=2.2,<3.0
+numpy
+sqlalchemy
+pymysql
+python-dotenv
+pyyaml
+pyarrow
+pyspark
+pytest
+great-expectations

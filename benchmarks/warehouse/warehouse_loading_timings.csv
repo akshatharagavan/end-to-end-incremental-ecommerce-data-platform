@@ -1,0 +1,10 @@
+stage,elapsed_seconds
+Source extraction,6.668233
+Initial fact table preparation,0.214083
+Customer dimension SCD Type 2,118.444367
+Product dimension SCD Type 1,14.564903
+Seller dimension SCD Type 1,0.772788
+Date dimension,1.611931
+Orders fact,74.31415
+Order items fact,47.296542
+Warehouse verification,1.677895
