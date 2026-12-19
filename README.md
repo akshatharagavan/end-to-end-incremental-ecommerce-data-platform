@@ -444,6 +444,7 @@ The project does not claim a deployed AWS S3, Glue, Athena or Redshift environme
 
 All performance results are local measurements and may vary with hardware, dataset size and software versions.
 
-## 18. Author
-
+## 18. Author - Akshatha (me)
+![Linkedin](https://www.linkedin.com/in/akshatha-veeraragavan/)
+![Github](https://github.com/akshatharagavan)
 Developed as a hands-on Data Engineering portfolio project demonstrating incremental data ingestion, distributed processing, data quality engineering, dimensional modelling, workflow orchestration, analytics engineering and automated testing.
